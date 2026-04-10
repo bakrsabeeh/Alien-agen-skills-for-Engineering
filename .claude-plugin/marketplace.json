@@ -1,0 +1,22 @@
+{
+  "name": "alien-engineering-marketplace",
+  "description": "Agent Skills for Engineering Excellence — system design, code review, debugging, API design, testing, performance, security, and incident response.",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "alien-engineering",
+      "description": "A comprehensive collection of 8 Agent Skills for software engineering excellence. Covers system design, code review, debugging methodology, API design, testing strategy, performance engineering, security engineering, and incident response.",
+      "source": "./",
+      "skills": [
+        "system-design",
+        "code-review",
+        "debugging-methodology",
+        "api-design",
+        "testing-strategy",
+        "performance-engineering",
+        "security-engineering",
+        "incident-response"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.DS_Store
+*.pyc
+__pycache__/
+*.egg-info/
+.env
+node_modules/
+dist/
+*.log
